@@ -578,17 +578,7 @@ footer{
     line-height: 1.6;
 }
 
-.certificate-btn {
-    display: inline-block;
-    margin-top: 15px;
-    margin-right: 8px;
-    padding: 10px 18px;
-    background-color: #222;
-    color: white;
-    text-decoration: none;
-    border-radius: 6px;
-    font-size: 14px;
-}
+
 
 .certificate-btn:hover {
     background-color: #555;
